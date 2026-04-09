@@ -12,10 +12,10 @@ import (
 
 type SetControlStructure struct {
 	location    *tokens.Token
-	target      nodes.Expression
-	expression  nodes.Expression
-	condition   nodes.Expression
-	alternative nodes.Expression
+	Target      nodes.Expression
+	Expression  nodes.Expression
+	Condition   nodes.Expression
+	Alternative nodes.Expression
 }
 
 func (scs *SetControlStructure) Position() *tokens.Token {
@@ -29,27 +29,27 @@ func (scs *SetControlStructure) String() string {
 func (scs *SetControlStructure) Execute(r *exec.Renderer, tag *nodes.ControlStructureBlock) error {
 	var value *exec.Value
 	// Evaluate expression
-	if scs.condition != nil && scs.alternative != nil {
-		condition := r.Eval(scs.condition)
+	if scs.Condition != nil && scs.Alternative != nil {
+		condition := r.Eval(scs.Condition)
 		if condition.IsError() {
 			return condition
 		}
 		if condition.Bool() {
-			value = r.Eval(scs.expression)
+			value = r.Eval(scs.Expression)
 		} else {
-			value = r.Eval(scs.alternative)
+			value = r.Eval(scs.Alternative)
 		}
 	} else {
-		value = r.Eval(scs.expression)
+		value = r.Eval(scs.Expression)
 	}
 	if value == nil {
-		return errors.Errorf(`Invalid value in 'set' tag: %s`, scs.expression)
+		return errors.Errorf(`Invalid value in 'set' tag: %s`, scs.Expression)
 	}
 	if value.IsError() {
 		return value
 	}
 
-	switch n := scs.target.(type) {
+	switch n := scs.Target.(type) {
 	case *nodes.Name:
 		r.Environment.Context.Set(n.Name.Val, value.Interface())
 	case *nodes.GetAttribute:
@@ -91,7 +91,7 @@ func setParser(p *parser.Parser, args *parser.Parser) (nodes.ControlStructure, e
 	}
 	switch n := ident.(type) {
 	case *nodes.Name, *nodes.Call, *nodes.GetItem, *nodes.GetAttribute:
-		cs.target = n
+		cs.Target = n
 	default:
 		return nil, errors.Errorf(`unexpected set target %s`, n)
 	}
@@ -105,17 +105,17 @@ func setParser(p *parser.Parser, args *parser.Parser) (nodes.ControlStructure, e
 	if err != nil {
 		return nil, err
 	}
-	cs.expression = expr
+	cs.Expression = expr
 	condition, alternative, err := args.ParseCondition()
 	if err != nil {
 		return nil, err
 	}
 	if condition != nil {
-		cs.condition = condition
+		cs.Condition = condition
 		if alternative == nil {
 			return nil, args.Error("Malformed 'set' if else condition", args.Current())
 		}
-		cs.alternative = alternative
+		cs.Alternative = alternative
 	}
 
 	// Remaining arguments
