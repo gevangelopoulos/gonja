@@ -3,8 +3,8 @@ package main
 import (
 	"os"
 
-	"github.com/nikolalohinski/gonja/v2"
-	"github.com/nikolalohinski/gonja/v2/exec"
+	"git-acm.vlaanderen.be/libs/gonja/v2"
+	"git-acm.vlaanderen.be/libs/gonja/v2/exec"
 )
 
 func main() {

@@ -6,8 +6,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/nikolalohinski/gonja/v2/tokens"
-	u "github.com/nikolalohinski/gonja/v2/utils"
+	"git-acm.vlaanderen.be/libs/gonja/v2/tokens"
+	u "git-acm.vlaanderen.be/libs/gonja/v2/utils"
 )
 
 // ----------------------------------------------------------------------------

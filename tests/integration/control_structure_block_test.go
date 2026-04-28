@@ -1,10 +1,10 @@
 package integration_test
 
 import (
+	"git-acm.vlaanderen.be/libs/gonja/v2"
+	"git-acm.vlaanderen.be/libs/gonja/v2/exec"
+	"git-acm.vlaanderen.be/libs/gonja/v2/loaders"
 	"github.com/MakeNowJust/heredoc"
-	"github.com/nikolalohinski/gonja/v2"
-	"github.com/nikolalohinski/gonja/v2/exec"
-	"github.com/nikolalohinski/gonja/v2/loaders"
 
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"

@@ -1,8 +1,8 @@
 package builtins
 
 import (
-	methods "github.com/nikolalohinski/gonja/v2/builtins/methods"
-	"github.com/nikolalohinski/gonja/v2/exec"
+	methods "git-acm.vlaanderen.be/libs/gonja/v2/builtins/methods"
+	"git-acm.vlaanderen.be/libs/gonja/v2/exec"
 )
 
 // Methods exports all builtins methods.

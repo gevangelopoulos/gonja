@@ -6,7 +6,7 @@ import (
 	"reflect"
 	"sync"
 
-	"github.com/nikolalohinski/gonja/v2/parser"
+	"git-acm.vlaanderen.be/libs/gonja/v2/parser"
 	"github.com/pkg/errors"
 )
 

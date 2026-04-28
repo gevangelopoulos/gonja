@@ -17,8 +17,8 @@ import (
 	"golang.org/x/text/cases"
 	"golang.org/x/text/language"
 
-	"github.com/nikolalohinski/gonja/v2/exec"
-	"github.com/nikolalohinski/gonja/v2/utils"
+	"git-acm.vlaanderen.be/libs/gonja/v2/exec"
+	"git-acm.vlaanderen.be/libs/gonja/v2/utils"
 )
 
 // Filters export all builtin filters

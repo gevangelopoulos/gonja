@@ -3,9 +3,9 @@ package parser
 import (
 	log "github.com/sirupsen/logrus"
 
-	"github.com/nikolalohinski/gonja/v2/logging"
-	"github.com/nikolalohinski/gonja/v2/nodes"
-	"github.com/nikolalohinski/gonja/v2/tokens"
+	"git-acm.vlaanderen.be/libs/gonja/v2/logging"
+	"git-acm.vlaanderen.be/libs/gonja/v2/nodes"
+	"git-acm.vlaanderen.be/libs/gonja/v2/tokens"
 )
 
 func (p *Parser) ParseTest(expr nodes.Expression) (nodes.Expression, error) {

@@ -6,9 +6,9 @@ import (
 
 	"github.com/pkg/errors"
 
-	"github.com/nikolalohinski/gonja/v2/config"
-	"github.com/nikolalohinski/gonja/v2/loaders"
-	"github.com/nikolalohinski/gonja/v2/nodes"
+	"git-acm.vlaanderen.be/libs/gonja/v2/config"
+	"git-acm.vlaanderen.be/libs/gonja/v2/loaders"
+	"git-acm.vlaanderen.be/libs/gonja/v2/nodes"
 )
 
 // Renderer is a node visitor in charge of rendering

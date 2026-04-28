@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/nikolalohinski/gonja/v2/exec"
+	"git-acm.vlaanderen.be/libs/gonja/v2/exec"
 )
 
 var adminList = []string{"user2"}

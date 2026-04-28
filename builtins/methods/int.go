@@ -1,8 +1,8 @@
 package methods
 
 import (
-	"github.com/nikolalohinski/gonja/v2/builtins/methods/pyint"
-	"github.com/nikolalohinski/gonja/v2/exec"
+	"git-acm.vlaanderen.be/libs/gonja/v2/builtins/methods/pyint"
+	"git-acm.vlaanderen.be/libs/gonja/v2/exec"
 )
 
 var intMethods = exec.NewMethodSet[int](map[string]exec.Method[int]{

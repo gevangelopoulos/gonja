@@ -5,7 +5,7 @@ import (
 
 	"github.com/pkg/errors"
 
-	"github.com/nikolalohinski/gonja/v2/nodes"
+	"git-acm.vlaanderen.be/libs/gonja/v2/nodes"
 )
 
 // FilterFunction is the type filter functions must fulfill

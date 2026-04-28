@@ -1,8 +1,8 @@
 package methods
 
 import (
-	"github.com/nikolalohinski/gonja/v2/builtins/methods/pybool"
-	"github.com/nikolalohinski/gonja/v2/exec"
+	"git-acm.vlaanderen.be/libs/gonja/v2/builtins/methods/pybool"
+	"git-acm.vlaanderen.be/libs/gonja/v2/exec"
 )
 
 var boolMethods = exec.NewMethodSet[bool](map[string]exec.Method[bool]{

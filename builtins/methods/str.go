@@ -3,9 +3,9 @@ package methods
 import (
 	"errors"
 
-	"github.com/nikolalohinski/gonja/v2/builtins/methods/pyerrors"
-	"github.com/nikolalohinski/gonja/v2/builtins/methods/pystring"
-	"github.com/nikolalohinski/gonja/v2/exec"
+	"git-acm.vlaanderen.be/libs/gonja/v2/builtins/methods/pyerrors"
+	"git-acm.vlaanderen.be/libs/gonja/v2/builtins/methods/pystring"
+	"git-acm.vlaanderen.be/libs/gonja/v2/exec"
 	"golang.org/x/exp/utf8string"
 )
 

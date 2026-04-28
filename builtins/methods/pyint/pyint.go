@@ -7,7 +7,7 @@ import (
 	"math/bits"
 	"strconv"
 
-	"github.com/nikolalohinski/gonja/v2/builtins/methods/pyerrors"
+	"git-acm.vlaanderen.be/libs/gonja/v2/builtins/methods/pyerrors"
 )
 
 type PyInt int

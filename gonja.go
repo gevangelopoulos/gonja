@@ -7,11 +7,11 @@ import (
 	"io"
 	"path"
 
-	"github.com/nikolalohinski/gonja/v2/builtins"
-	"github.com/nikolalohinski/gonja/v2/config"
-	"github.com/nikolalohinski/gonja/v2/exec"
-	"github.com/nikolalohinski/gonja/v2/loaders"
-	"github.com/nikolalohinski/gonja/v2/logging"
+	"git-acm.vlaanderen.be/libs/gonja/v2/builtins"
+	"git-acm.vlaanderen.be/libs/gonja/v2/config"
+	"git-acm.vlaanderen.be/libs/gonja/v2/exec"
+	"git-acm.vlaanderen.be/libs/gonja/v2/loaders"
+	"git-acm.vlaanderen.be/libs/gonja/v2/logging"
 	"github.com/sirupsen/logrus"
 )
 

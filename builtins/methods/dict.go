@@ -3,7 +3,7 @@ package methods
 import (
 	"sort"
 
-	"github.com/nikolalohinski/gonja/v2/exec"
+	"git-acm.vlaanderen.be/libs/gonja/v2/exec"
 )
 
 var dictMethods = exec.NewMethodSet[map[string]any](map[string]exec.Method[map[string]any]{

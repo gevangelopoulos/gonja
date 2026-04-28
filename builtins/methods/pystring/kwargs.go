@@ -5,7 +5,7 @@ import (
 	"reflect"
 	"strconv"
 
-	"github.com/nikolalohinski/gonja/v2/builtins/methods/pyerrors"
+	"git-acm.vlaanderen.be/libs/gonja/v2/builtins/methods/pyerrors"
 )
 
 // AttributeGetter is used to resolve nested kw-args.

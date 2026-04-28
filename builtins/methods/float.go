@@ -1,8 +1,8 @@
 package methods
 
 import (
-	"github.com/nikolalohinski/gonja/v2/builtins/methods/pyfloat"
-	"github.com/nikolalohinski/gonja/v2/exec"
+	"git-acm.vlaanderen.be/libs/gonja/v2/builtins/methods/pyfloat"
+	"git-acm.vlaanderen.be/libs/gonja/v2/exec"
 )
 
 var floatMethods = exec.NewMethodSet[float64](map[string]exec.Method[float64]{

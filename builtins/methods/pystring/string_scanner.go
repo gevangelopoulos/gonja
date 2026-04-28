@@ -6,7 +6,7 @@ import (
 	"strings"
 	"unicode"
 
-	"github.com/nikolalohinski/gonja/v2/builtins/methods/pyerrors"
+	"git-acm.vlaanderen.be/libs/gonja/v2/builtins/methods/pyerrors"
 )
 
 // Token represents a token in the input string

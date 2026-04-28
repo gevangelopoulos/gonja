@@ -4,10 +4,10 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/nikolalohinski/gonja/v2/exec"
-	"github.com/nikolalohinski/gonja/v2/nodes"
-	"github.com/nikolalohinski/gonja/v2/parser"
-	"github.com/nikolalohinski/gonja/v2/tokens"
+	"git-acm.vlaanderen.be/libs/gonja/v2/exec"
+	"git-acm.vlaanderen.be/libs/gonja/v2/nodes"
+	"git-acm.vlaanderen.be/libs/gonja/v2/parser"
+	"git-acm.vlaanderen.be/libs/gonja/v2/tokens"
 )
 
 type RawControlStructure struct {

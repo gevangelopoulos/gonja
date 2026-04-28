@@ -9,8 +9,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/nikolalohinski/gonja/v2/logging"
-	u "github.com/nikolalohinski/gonja/v2/utils"
+	"git-acm.vlaanderen.be/libs/gonja/v2/logging"
+	u "git-acm.vlaanderen.be/libs/gonja/v2/utils"
 	"github.com/pkg/errors"
 	log "github.com/sirupsen/logrus"
 )

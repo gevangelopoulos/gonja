@@ -6,9 +6,9 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/nikolalohinski/gonja/v2/logging"
-	"github.com/nikolalohinski/gonja/v2/nodes"
-	"github.com/nikolalohinski/gonja/v2/tokens"
+	"git-acm.vlaanderen.be/libs/gonja/v2/logging"
+	"git-acm.vlaanderen.be/libs/gonja/v2/nodes"
+	"git-acm.vlaanderen.be/libs/gonja/v2/tokens"
 	log "github.com/sirupsen/logrus"
 )
 

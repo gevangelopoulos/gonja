@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"strconv"
 
+	"git-acm.vlaanderen.be/libs/gonja/v2/config"
+	"git-acm.vlaanderen.be/libs/gonja/v2/tokens"
 	"github.com/MakeNowJust/heredoc"
-	"github.com/nikolalohinski/gonja/v2/config"
-	"github.com/nikolalohinski/gonja/v2/tokens"
 
 	. "github.com/onsi/ginkgo/v2"
 	. "github.com/onsi/gomega"
