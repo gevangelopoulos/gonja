@@ -1,4 +1,4 @@
-module github.com/nikolalohinski/gonja/v2
+module git-acm.vlaanderen.be/libs/gonja/v2
 
 go 1.24.4
 
@@ -7,6 +7,7 @@ require (
 	github.com/dustin/go-humanize v1.0.1
 	github.com/hexops/gotextdiff v1.0.3
 	github.com/json-iterator/go v1.1.12
+	github.com/nikolalohinski/gonja/v2 v2.8.0
 	github.com/onsi/ginkgo/v2 v2.23.4
 	github.com/onsi/gomega v1.37.0
 	github.com/pkg/errors v0.9.1
@@ -27,7 +28,6 @@ require (
 	golang.org/x/net v0.37.0 // indirect
 	golang.org/x/sys v0.32.0 // indirect
 	golang.org/x/tools v0.31.0 // indirect
-	gopkg.in/check.v1 v1.0.0-20190902080502-41f04d3bba15 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
 
