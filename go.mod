@@ -7,7 +7,6 @@ require (
 	github.com/dustin/go-humanize v1.0.1
 	github.com/hexops/gotextdiff v1.0.3
 	github.com/json-iterator/go v1.1.12
-	git-acm.vlaanderen.be/libs/gonja/v2 v2.8.0
 	github.com/onsi/ginkgo/v2 v2.23.4
 	github.com/onsi/gomega v1.37.0
 	github.com/pkg/errors v0.9.1
